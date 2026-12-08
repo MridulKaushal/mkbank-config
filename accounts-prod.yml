@@ -5,7 +5,7 @@ accounts:
   message: "Welcome to EazyBank accounts related prod APIs "
   contactDetails:
     name: "Rein - Product Owner"
-    email: "rein@eazybank.com"
+    email: "{cipher}5cdb73d7faa28c958325dc04dbfc3fc29d4b58eaca8598495658f00b6d1e78ba6e6b84323373b7a1cb04c7d19b27a10f"
   onCallSupport:
     - (777) 324-1234
     - (888) 567-3453
